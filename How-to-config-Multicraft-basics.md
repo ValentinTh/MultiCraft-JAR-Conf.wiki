@@ -1,4 +1,4 @@
-In this special config list, we accept to use Minecraft user as master and IDservers user as launcher of respective servers.
+In this special config list, we accept to use Minecraft user as master and IDserver user as launcher of respective servers.
 
 ### Define Default profil to My-jar.jar.conf (when random .jar name)
 In ~/multicraft :
