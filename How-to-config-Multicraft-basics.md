@@ -5,7 +5,7 @@ In ~/multicraft :
 1. Create 'server_configs.conf' file
 1. Add :
 [config]
-default=custom.jar.conf
+default=my-jar.jar.conf
 1. Save
 
 It will show Default as profil name but launch server with my-jar.jar.conf parameters.
