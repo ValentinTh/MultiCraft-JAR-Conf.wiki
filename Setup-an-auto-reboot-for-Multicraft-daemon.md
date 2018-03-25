@@ -6,7 +6,7 @@ To do so, we will proceed as it follow :
 1. Connect to your server
 1. Be sure that CURL is installed
 1. Apply the following command to get config and write it on startup file.  
-`curl https://raw.githubusercontent.com/ValentinTh/MultiCraft-JAR-Conf/master/scripts/multicraft-systemd.txt > /lib/systemd/system/multicraft.service`  
+`curl https://raw.githubusercontent.com/ValentinTh/MultiCraft-JAR-Conf/master/daemon/multicraft-systemd.txt > /lib/systemd/system/multicraft.service`  
 1. Then you enable this service with `systemcl enable multicraft`
 1. ✅ Done!
 
